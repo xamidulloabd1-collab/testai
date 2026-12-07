@@ -1,0 +1,84 @@
+{
+  "nav": {
+    "dashboard": "Главная", "aiGenerator": "AI генератор тестов", "pdfToTest": "PDF в тест",
+    "questionBank": "Банк вопросов", "tests": "Мои тесты", "exams": "Экзамены",
+    "practice": "Практика", "results": "Результаты", "analytics": "Аналитика",
+    "subjects": "Предметы", "students": "Ученики", "groups": "Группы",
+    "certificates": "Сертификаты", "templates": "Шаблоны", "reports": "Отчёты",
+    "exportCenter": "Экспорт", "settings": "Настройки", "pricing": "Тарифы", "help": "Помощь"
+  },
+  "landing": {
+    "headline": "Новое поколение создания тестов.",
+    "description": "Создавайте тесты из текста и PDF, проводите экзамены, анализируйте результаты и профессионально оценивайте знания.",
+    "ctaPrimary": "Создать тест", "ctaSecondary": "Смотреть демо",
+    "slogan": "Проверяйте знания. Улучшайте результаты."
+  },
+  "common": {
+    "save": "Сохранить", "cancel": "Отмена", "delete": "Удалить", "edit": "Редактировать",
+    "create": "Создать", "search": "Поиск", "filter": "Фильтр", "loading": "Загрузка...",
+    "error": "Ошибка", "success": "Успех", "confirm": "Подтвердить", "back": "Назад",
+    "next": "Далее", "finish": "Завершить", "yes": "Да", "no": "Нет", "submit": "Отправить",
+    "close": "Закрыть", "duplicate": "Дублировать", "archive": "В архив", "restore": "Восстановить",
+    "export": "Экспорт", "import": "Импорт", "preview": "Предпросмотр", "start": "Начать",
+    "continue": "Продолжить", "all": "Все", "none": "Нет", "total": "Всего",
+    "points": "баллов", "questions": "вопросов", "minutes": "минут"
+  },
+  "theme": { "light": "Светлая", "dark": "Тёмная", "system": "Системная" },
+  "language": { "uz": "O'zbekcha", "ru": "Русский", "en": "English" },
+  "questionTypes": {
+    "single_choice": "Один ответ", "multiple_choice": "Несколько ответов",
+    "true_false": "Верно / Неверно", "short_answer": "Краткий ответ",
+    "essay": "Эссе", "fill_blank": "Заполнить пропуск", "matching": "Сопоставление",
+    "ordering": "Упорядочивание", "numeric": "Числовой ответ", "image_choice": "Выбор по изображению"
+  },
+  "difficulty": { "beginner": "Начальный", "easy": "Лёгкий", "medium": "Средний", "hard": "Сложный", "expert": "Эксперт" },
+  "reviewStatus": { "draft": "Черновик", "needs_review": "Требует проверки", "reviewed": "Проверено", "archived": "В архиве" },
+  "dashboard": {
+    "totalTests": "Всего тестов", "totalQuestions": "Всего вопросов",
+    "completedAttempts": "Завершённые попытки", "avgScore": "Средний балл",
+    "passed": "Сдали", "pendingReview": "Ожидают проверки",
+    "quickActions": "Быстрые действия", "recentTests": "Последние тесты",
+    "noData": "Пока нет данных. Создайте тест, чтобы начать.", "sampleBadge": "Демо-данные"
+  },
+  "exam": {
+    "startExam": "Начать экзамен", "participantName": "Ваше имя",
+    "timeRemaining": "Осталось времени", "question": "Вопрос", "of": "из",
+    "markForReview": "Отметить для проверки", "previous": "Назад", "next": "Далее",
+    "finishExam": "Завершить экзамен", "confirmFinish": "Завершить экзамен?",
+    "unanswered": "Без ответа", "answered": "Отвечено", "marked": "Отмечено", "notVisited": "Не просмотрено",
+    "timeWarning": "Внимание: осталось менее 1 минуты!",
+    "autoSubmitted": "Время вышло. Экзамен отправлен автоматически.",
+    "practiceNotice": "Это локальный экзамен. Удалённый прокторинг недоступен.",
+    "answerSaved": "Ответ сохранён"
+  },
+  "results": {
+    "title": "Результаты", "earned": "Набрано", "max": "Максимум", "percentage": "Процент",
+    "grade": "Оценка", "passed": "Сдано", "failed": "Не сдано", "pending": "На проверке",
+    "reviewAnswers": "Просмотр ответов", "retryIncorrect": "Повторить ошибки",
+    "generateCertificate": "Создать сертификат", "download": "Скачать", "print": "Печать"
+  },
+  "grading": { "manualReview": "Ручная проверка", "autoScore": "Авто-балл", "manualScore": "Ручной балл", "feedback": "Отзыв", "rubric": "Рубрика", "finalize": "Завершить" },
+  "settings": {
+    "profile": "Профиль", "workspace": "Рабочее пространство", "displayName": "Отображаемое имя",
+    "workspaceName": "Название рабочего пространства", "organizationName": "Название организации",
+    "language": "Язык", "theme": "Тема", "workspaceMode": "Режим", "deleteProfile": "Удалить профиль"
+  },
+  "pdf": {
+    "upload": "Загрузить PDF", "pageCount": "Количество страниц", "extracting": "Извлечение текста...",
+    "pageRange": "Диапазон страниц", "preview": "Предпросмотр текста", "generate": "Сгенерировать вопросы",
+    "passwordProtected": "PDF защищён паролем", "invalidFile": "Неверный тип файла",
+    "scannedWarning": "Похоже, PDF содержит сканированные страницы. OCR недоступен."
+  },
+  "generator": {
+    "title": "AI генератор тестов — локальное демо",
+    "disclaimer": "Это не настоящий генеративный ИИ. Вопросы извлекаются по детерминированным правилам.",
+    "pasteText": "Вставить текст", "importFile": "Импорт файла", "questionCount": "Количество вопросов",
+    "language": "Язык вопросов", "difficulty": "Сложность", "generate": "Сгенерировать",
+    "reviewGenerated": "Проверить сгенерированные", "approve": "Одобрить", "reject": "Отклонить",
+    "insufficient": "Исходный текст слишком мал."
+  },
+  "errors": {
+    "storageFailed": "Локальное сохранение не удалось.",
+    "notFound": "Не найдено", "invalidId": "Неверный идентификатор", "validationFailed": "Проверка не удалась"
+  }
+}

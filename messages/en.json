@@ -1,0 +1,84 @@
+{
+  "nav": {
+    "dashboard": "Dashboard", "aiGenerator": "AI Test Generator", "pdfToTest": "PDF to Test",
+    "questionBank": "Question Bank", "tests": "My Tests", "exams": "Examinations",
+    "practice": "Practice", "results": "Results", "analytics": "Analytics",
+    "subjects": "Subjects", "students": "Students", "groups": "Groups",
+    "certificates": "Certificates", "templates": "Templates", "reports": "Reports",
+    "exportCenter": "Export Center", "settings": "Settings", "pricing": "Pricing", "help": "Help"
+  },
+  "landing": {
+    "headline": "A new generation of test creation.",
+    "description": "Create tests from text and PDF documents, run examinations, analyze results, and assess knowledge professionally.",
+    "ctaPrimary": "Create a Test", "ctaSecondary": "See Demo",
+    "slogan": "Test your knowledge. Improve your results."
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "delete": "Delete", "edit": "Edit",
+    "create": "Create", "search": "Search", "filter": "Filter", "loading": "Loading...",
+    "error": "Error", "success": "Success", "confirm": "Confirm", "back": "Back",
+    "next": "Next", "finish": "Finish", "yes": "Yes", "no": "No", "submit": "Submit",
+    "close": "Close", "duplicate": "Duplicate", "archive": "Archive", "restore": "Restore",
+    "export": "Export", "import": "Import", "preview": "Preview", "start": "Start",
+    "continue": "Continue", "all": "All", "none": "None", "total": "Total",
+    "points": "points", "questions": "questions", "minutes": "minutes"
+  },
+  "theme": { "light": "Light", "dark": "Dark", "system": "System" },
+  "language": { "uz": "O'zbekcha", "ru": "Русский", "en": "English" },
+  "questionTypes": {
+    "single_choice": "Single Choice", "multiple_choice": "Multiple Choice",
+    "true_false": "True / False", "short_answer": "Short Answer", "essay": "Essay",
+    "fill_blank": "Fill in the Blank", "matching": "Matching", "ordering": "Ordering",
+    "numeric": "Numeric Answer", "image_choice": "Image Choice"
+  },
+  "difficulty": { "beginner": "Beginner", "easy": "Easy", "medium": "Medium", "hard": "Hard", "expert": "Expert" },
+  "reviewStatus": { "draft": "Draft", "needs_review": "Needs Review", "reviewed": "Reviewed", "archived": "Archived" },
+  "dashboard": {
+    "totalTests": "Total Tests", "totalQuestions": "Total Questions",
+    "completedAttempts": "Completed Attempts", "avgScore": "Average Score",
+    "passed": "Passed", "pendingReview": "Pending Review",
+    "quickActions": "Quick Actions", "recentTests": "Recent Tests",
+    "noData": "No data yet. Create a test to begin.", "sampleBadge": "Sample data"
+  },
+  "exam": {
+    "startExam": "Start Examination", "participantName": "Your name",
+    "timeRemaining": "Time Remaining", "question": "Question", "of": "of",
+    "markForReview": "Mark for Review", "previous": "Previous", "next": "Next",
+    "finishExam": "Finish Examination", "confirmFinish": "Finish the examination?",
+    "unanswered": "Unanswered", "answered": "Answered", "marked": "Marked for review", "notVisited": "Not visited",
+    "timeWarning": "Warning: less than 1 minute remaining!",
+    "autoSubmitted": "Time expired. Examination submitted automatically.",
+    "practiceNotice": "This is a local examination. Remote proctoring is not available.",
+    "answerSaved": "Answer saved"
+  },
+  "results": {
+    "title": "Results", "earned": "Earned", "max": "Maximum", "percentage": "Percentage",
+    "grade": "Grade", "passed": "Passed", "failed": "Failed", "pending": "Pending Review",
+    "reviewAnswers": "Review Answers", "retryIncorrect": "Retry Incorrect",
+    "generateCertificate": "Generate Certificate", "download": "Download", "print": "Print"
+  },
+  "grading": { "manualReview": "Manual Review", "autoScore": "Auto Score", "manualScore": "Manual Score", "feedback": "Feedback", "rubric": "Rubric", "finalize": "Finalize" },
+  "settings": {
+    "profile": "Profile", "workspace": "Workspace", "displayName": "Display Name",
+    "workspaceName": "Workspace Name", "organizationName": "Organization Name",
+    "language": "Language", "theme": "Theme", "workspaceMode": "Workspace Mode", "deleteProfile": "Delete Profile"
+  },
+  "pdf": {
+    "upload": "Upload PDF", "pageCount": "Page Count", "extracting": "Extracting text...",
+    "pageRange": "Page Range", "preview": "Text Preview", "generate": "Generate Questions",
+    "passwordProtected": "PDF is password protected", "invalidFile": "Invalid file type",
+    "scannedWarning": "This PDF appears to contain scanned pages. OCR is unavailable."
+  },
+  "generator": {
+    "title": "AI Test Generator — Local Demo Mode",
+    "disclaimer": "This is not a real generative AI model. Questions are extracted using deterministic rules.",
+    "pasteText": "Paste Text", "importFile": "Import File", "questionCount": "Question Count",
+    "language": "Question Language", "difficulty": "Difficulty", "generate": "Generate",
+    "reviewGenerated": "Review Generated", "approve": "Approve", "reject": "Reject",
+    "insufficient": "Source text was insufficient."
+  },
+  "errors": {
+    "storageFailed": "Local storage failed.",
+    "notFound": "Not found", "invalidId": "Invalid identifier", "validationFailed": "Validation failed"
+  }
+}

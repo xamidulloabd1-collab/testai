@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "dashboard": "Bosh sahifa", "aiGenerator": "AI test generator",
+    "pdfToTest": "PDF dan test", "questionBank": "Savollar banki",
+    "tests": "Testlarim", "exams": "Imtihonlar", "practice": "Mashq qilish",
+    "results": "Natijalar", "analytics": "Statistika", "subjects": "Fanlar",
+    "students": "O'quvchilar", "groups": "Guruhlar", "certificates": "Sertifikatlar",
+    "templates": "Shablonlar", "reports": "Hisobotlar", "exportCenter": "Eksport markazi",
+    "settings": "Sozlamalar", "pricing": "Narxlar", "help": "Yordam"
+  },
+  "landing": {
+    "headline": "Test yaratishning yangi avlodi.",
+    "description": "Matn va PDF hujjatlardan testlar yarating, imtihonlarni boshqaring, natijalarni tahlil qiling va bilimni professional baholang.",
+    "ctaPrimary": "Test yaratish", "ctaSecondary": "Demo ko'rish",
+    "slogan": "Bilimni sinang. Natijani rivojlantiring."
+  },
+  "common": {
+    "save": "Saqlash", "cancel": "Bekor qilish", "delete": "O'chirish",
+    "edit": "Tahrirlash", "create": "Yaratish", "search": "Qidirish",
+    "filter": "Filtr", "loading": "Yuklanmoqda...", "error": "Xatolik",
+    "success": "Muvaffaqiyat", "confirm": "Tasdiqlash", "back": "Orqaga",
+    "next": "Keyingi", "finish": "Yakunlash", "yes": "Ha", "no": "Yo'q",
+    "submit": "Yuborish", "close": "Yopish", "duplicate": "Nusxalash",
+    "archive": "Arxivlash", "restore": "Tiklash", "export": "Eksport",
+    "import": "Import", "preview": "Ko'rish", "start": "Boshlash",
+    "continue": "Davom etish", "all": "Hammasi", "none": "Yo'q",
+    "total": "Jami", "points": "ball", "questions": "savollar", "minutes": "daqiqa"
+  },
+  "theme": { "light": "Yorug'", "dark": "Tungi", "system": "Tizim" },
+  "language": { "uz": "O'zbekcha", "ru": "Русский", "en": "English" },
+  "questionTypes": {
+    "single_choice": "Bitta javob", "multiple_choice": "Ko'p javob",
+    "true_false": "To'g'ri / Noto'g'ri", "short_answer": "Qisqa javob",
+    "essay": "Insho", "fill_blank": "Bo'sh joyni to'ldirish",
+    "matching": "Moslashtirish", "ordering": "Tartiblash",
+    "numeric": "Raqamli javob", "image_choice": "Rasmli tanlov"
+  },
+  "difficulty": { "beginner": "Boshlang'ich", "easy": "Oson", "medium": "O'rta", "hard": "Qiyin", "expert": "Ekspert" },
+  "reviewStatus": { "draft": "Qoralama", "needs_review": "Tekshirish kerak", "reviewed": "Tekshirilgan", "archived": "Arxivlangan" },
+  "dashboard": {
+    "totalTests": "Jami testlar", "totalQuestions": "Jami savollar",
+    "completedAttempts": "Yakunlangan urinishlar", "avgScore": "O'rtacha ball",
+    "passed": "O'tgan", "pendingReview": "Kutilayotgan tekshiruv",
+    "quickActions": "Tezkor amallar", "recentTests": "So'nggi testlar",
+    "noData": "Hozircha ma'lumot yo'q. Boshlash uchun test yarating.",
+    "sampleBadge": "Namuna ma'lumotlari"
+  },
+  "exam": {
+    "startExam": "Imtihonni boshlash", "participantName": "Ismingiz",
+    "timeRemaining": "Qolgan vaqt", "question": "Savol", "of": "dan",
+    "markForReview": "Tekshirish uchun belgilash", "previous": "Oldingi",
+    "next": "Keyingi", "finishExam": "Imtihonni yakunlash",
+    "confirmFinish": "Imtihonni yakunlamoqchimisiz?", "unanswered": "Javobsiz",
+    "answered": "Javob berilgan", "marked": "Belgilangan", "notVisited": "Ko'rilmagan",
+    "timeWarning": "Diqqat: 1 daqiqadan kamroq vaqt qoldi!",
+    "autoSubmitted": "Vaqt tugadi. Imtihon avtomatik yuborildi.",
+    "practiceNotice": "Bu mahalliy imtihon. Remote proctoring mavjud emas.",
+    "answerSaved": "Javob saqlandi"
+  },
+  "results": {
+    "title": "Natijalar", "earned": "To'plangan", "max": "Maksimal",
+    "percentage": "Foiz", "grade": "Baho", "passed": "O'tdi",
+    "failed": "O'tmadi", "pending": "Tekshiruvda",
+    "reviewAnswers": "Javoblarni ko'rish", "retryIncorrect": "Xato javoblarni qayta ishlash",
+    "generateCertificate": "Sertifikat yaratish", "download": "Yuklab olish", "print": "Chop etish"
+  },
+  "grading": {
+    "manualReview": "Qo'lda baholash", "autoScore": "Avtomatik ball",
+    "manualScore": "Qo'lda ball", "feedback": "Izoh", "rubric": "Rubrika", "finalize": "Yakunlash"
+  },
+  "settings": {
+    "profile": "Profil", "workspace": "Ish maydoni",
+    "displayName": "Ko'rsatiladigan ism", "workspaceName": "Ish maydoni nomi",
+    "organizationName": "Tashkilot nomi", "language": "Til", "theme": "Mavzu",
+    "workspaceMode": "Ish maydoni rejimi", "deleteProfile": "Profilni o'chirish"
+  },
+  "pdf": {
+    "upload": "PDF yuklash", "pageCount": "Sahifalar soni",
+    "extracting": "Matn olinmoqda...", "pageRange": "Sahifa oralig'i",
+    "preview": "Matn ko'rinishi", "generate": "Savollar yaratish",
+    "passwordProtected": "PDF parol bilan himoyalangan", "invalidFile": "Noto'g'ri fayl turi",
+    "scannedWarning": "Bu PDF skanerlangan sahifalarni o'z ichiga olgan ko'rinadi. OCR mavjud emas."
+  },
+  "generator": {
+    "title": "AI test generator — mahalliy demo",
+    "disclaimer": "Bu haqiqiy generativ AI emas. Savollar matndan deterministik qoidalar asosida ajratiladi.",
+    "pasteText": "Matn kiritish", "importFile": "Fayl import",
+    "questionCount": "Savollar soni", "language": "Savol tili",
+    "difficulty": "Qiyinlik", "generate": "Yaratish",
+    "reviewGenerated": "Yaratilganlarni tekshirish", "approve": "Tasdiqlash",
+    "reject": "Rad etish", "insufficient": "Manba matni juda kam."
+  },
+  "errors": {
+    "storageFailed": "Mahalliy saqlash muvaffaqiyatsiz.",
+    "notFound": "Topilmadi", "invalidId": "Noto'g'ri identifikator", "validationFailed": "Tekshiruv muvaffaqiyatsiz"
+  }
+}
