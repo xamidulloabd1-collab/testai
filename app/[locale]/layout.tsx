@@ -12,19 +12,23 @@ export const metadata: Metadata = {
 };
 
 export default async function LocaleLayout({
-  children, params,
-}: { children: React.ReactNode; params: { locale: string } }) {
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: { locale: string };
+}) {
   const messages = await getMessages();
   return (
     <html lang={params.locale} suppressHydrationWarning>
       <body>
-        <NextIntlClientProvider messages={messages}>
-          <ThemeProvider>
-            <SettingsProvider>
+        <NextIntlClientProvider locale={params.locale} messages={messages}>
+          <SettingsProvider>
+            <ThemeProvider>
               {children}
               <Toaster richColors position="top-right" />
-            </SettingsProvider>
-          </ThemeProvider>
+            </ThemeProvider>
+          </SettingsProvider>
         </NextIntlClientProvider>
       </body>
     </html>
