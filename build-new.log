@@ -1,0 +1,28 @@
+
+> testai@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+
+./components/exam/exam-interface.tsx
+41:6  Warning: React Hook useEffect has a missing dependency: 'autoSubmit'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+80:6  Warning: React Hook useEffect has a missing dependency: 'autoSubmit'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/basic-features/eslint#disabling-rules
+Failed to compile.
+
+./components/exam/exam-interface.tsx:76:39
+Type error: Argument of type 'ExamAttempt' is not assignable to parameter of type 'TimerState'.
+  Property 'durationMs' is missing in type 'ExamAttempt' but required in type 'TimerState'.
+
+[0m [90m 74 |[39m     [36mif[39m (attempt[33m.[39mstate [33m!==[39m [32m'in_progress'[39m) [36mreturn[39m[33m;[39m[0m
+[0m [90m 75 |[39m     [36mif[39m (now [33m>=[39m attempt[33m.[39mdeadlineAt [33m&&[39m [33m![39msubmittedRef[33m.[39mcurrent) [36mvoid[39m autoSubmit(attempt[33m,[39m questions)[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 76 |[39m     [36mif[39m (shouldWarn(computeRemainingMs(attempt[33m,[39m now)) [33m&&[39m [33m![39mwarnedRef[33m.[39mcurrent) {[0m
+[0m [90m    |[39m                                       [31m[1m^[22m[39m[0m
+[0m [90m 77 |[39m       warnedRef[33m.[39mcurrent [33m=[39m [36mtrue[39m[33m;[39m[0m
+[0m [90m 78 |[39m       toast[33m.[39mwarning(t([32m'timeWarning'[39m))[33m;[39m[0m
+[0m [90m 79 |[39m     }[0m

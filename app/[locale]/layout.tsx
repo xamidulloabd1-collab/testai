@@ -12,11 +12,11 @@ export const metadata: Metadata = {
 };
 
 export default async function LocaleLayout({
-  children, params: { locale },
+  children, params,
 }: { children: React.ReactNode; params: { locale: string } }) {
   const messages = await getMessages();
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={params.locale} suppressHydrationWarning>
       <body>
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider>
